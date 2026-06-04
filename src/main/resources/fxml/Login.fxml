@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane prefHeight="600" prefWidth="900" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.neobank.controller.LoginController" stylesheets="@/css/login.css">
+    <center>
+        <VBox fx:id="loginBox" alignment="CENTER" maxWidth="380" spacing="18">
+
+            <Label styleClass="titulo-login" text="NEOBANK" />
+
+            <Label styleClass="subtitulo-login"
+                   text="Digital Banking Platform" />
+
+            <Separator prefWidth="300"
+                       styleClass="separator-login" />
+
+            <Label styleClass="campo-label"
+                   text="Usuario" />
+
+            <TextField fx:id="txtUsuario"
+                       prefHeight="40"
+                       prefWidth="300"
+                       promptText="Ingrese su usuario" />
+
+            <Label styleClass="campo-label"
+                   text="Contraseña" />
+
+            <StackPane alignment="CENTER_RIGHT">
+
+                <PasswordField fx:id="txtPassword"
+                               prefHeight="40"
+                               prefWidth="300"
+                               promptText="Ingrese su contraseña"/>
+
+                <TextField fx:id="txtPasswordVisible"
+                           prefHeight="40"
+                           prefWidth="300"
+                           visible="false"
+                           managed="false"
+                           promptText="Ingrese su contraseña"/>
+
+                <Button fx:id="btnTogglePassword"
+                        text="👁"
+                        onAction="#togglePasswordVisibility"
+                        styleClass="eye-button"
+                        StackPane.alignment="CENTER_RIGHT"
+                        translateX="-10"/>
+            </StackPane>
+
+            <Label fx:id="lblError"/>
+
+            <Button fx:id="btnLogin"
+                    onAction="#handleLogin"
+                    onMouseEntered="#onMouseEntered"
+                    onMouseExited="#onMouseExited"
+                    prefHeight="42"
+                    prefWidth="300"
+                    text="INGRESAR"/>
+
+            <Label styleClass="footer-login"
+                   text="NeoBank VARO-SOUE-YEFRY"/>
+
+        </VBox>
+
+    </center>
+</BorderPane>

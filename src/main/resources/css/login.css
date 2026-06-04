@@ -1,0 +1,94 @@
+/*FONDO GENERAL*/
+.root {
+    -fx-background-image: url("/images/fondologin.png");
+    -fx-background-size: cover;
+    -fx-background-position: center center;
+    -fx-background-repeat: no-repeat;
+}
+/*PANEL LOGIN*/
+#loginBox {
+    -fx-background-color: rgba(0, 0, 0, 0.55);
+    -fx-background-radius: 25;
+    -fx-border-color: rgba(212, 175, 55, 0.7);
+    -fx-border-width: 1.5;
+    -fx-border-radius: 25;
+    -fx-padding: 45;
+}
+/*INPUTS*/
+.text-field, .password-field {
+    -fx-background-color: rgba(255, 255, 255, 0.08);
+    -fx-text-fill: white;
+    -fx-prompt-text-fill: #9e9e9e;
+    -fx-background-radius: 10;
+    -fx-border-color: #D4AF37;
+    -fx-border-radius: 10;
+    -fx-padding: 10;
+}
+.text-field:focused, .password-field:focused {
+    -fx-border-color: #FFD966;
+    -fx-effect: dropshadow(gaussian, rgba(212,175,55,0.5), 12, 0, 0, 0);
+}
+/*BOTON*/
+.button {
+    -fx-background-color: #D4AF37;
+    -fx-text-fill: black;
+    -fx-font-weight: bold;
+    -fx-background-radius: 12;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: #FFD966;
+    -fx-scale-x: 1.02;
+    -fx-scale-y: 1.02;
+}
+/*BOTON OJITO*/
+.eye-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #D4AF37;
+    -fx-cursor: hand;
+}
+.eye-button:hover{
+    -fx-text-fill: #FFD966;
+}
+/* TITULO */
+.titulo-login {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #D4AF37;
+}
+
+/* SUBTITULO */
+.subtitulo-login {
+    -fx-font-size: 12px;
+    -fx-text-fill: #c0c0c0;
+}
+
+/* LABELS DE CAMPOS */
+.campo-label {
+    -fx-text-fill: #D4AF37;
+    -fx-font-size: 12px;
+}
+
+/* PIE DE PAGINA */
+.footer-login {
+    -fx-text-fill: #8a8a8a;
+    -fx-font-size: 11px;
+}
+
+/* MENSAJES DE ERROR */
+#lblError {
+    -fx-text-fill: #ef5350;
+    -fx-font-size: 12px;
+}
+
+/* SEPARADOR */
+.separator-login .line {
+    -fx-border-color: #D4AF37;
+    -fx-border-width: 1;
+}
+.error-field {
+    -fx-border-color: #ff4d4d;
+    -fx-border-width: 2;
+    -fx-effect: dropshadow(gaussian, rgba(255,77,77,0.4), 8, 0, 0, 0);
+}
